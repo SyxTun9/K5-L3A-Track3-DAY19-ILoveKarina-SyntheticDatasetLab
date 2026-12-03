@@ -1,0 +1,27 @@
+{
+  "config": {
+    "backend": "greedy_agent",
+    "model": "StochasticGreedyAgent-v1",
+    "difficulty": "medium",
+    "num_tasks": 25,
+    "rollouts_per_task": 4,
+    "temperature": null
+  },
+  "counts": {
+    "total_rollouts": 100,
+    "accepted_pass": 22,
+    "rejected_fail": 78,
+    "pass_rate": 0.22,
+    "tasks_with_at_least_one_pass_sft": 14,
+    "tasks_mixed_pass_and_fail_dpo": 13,
+    "tasks_all_pass": 1,
+    "tasks_all_fail": 11,
+    "dpo_pairs_created": 13
+  },
+  "reason_breakdown": {
+    "ROOM_OVERLAP": 49,
+    "PASS": 22,
+    "CONFLICT_OVERLAP": 18,
+    "PRECEDENCE_VIOLATION": 11
+  }
+}
